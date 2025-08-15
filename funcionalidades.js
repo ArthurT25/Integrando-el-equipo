@@ -1,8 +1,8 @@
  const galeria = [
             {
                 src: "img1.jpg",
-                title: "Título de imagen 1",
-                description: "Descripción de la imagen 1."
+                title: "Tierra vista desde el espacio",
+                description: "Imagen sacada por la NASA de nuestro planeta Tierra."
             },
             {
                 src: "img2.jpg",
