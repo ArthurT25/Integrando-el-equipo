@@ -6,7 +6,7 @@
             },
             {
                 src: "img2.jpg",
-                title: "Sala de servidores",
+                title: "Sala de servidores y computadoras",
                 description: "Esta imagen muestra una sala de servidores moderna con múltiples racks."
             },
             {
